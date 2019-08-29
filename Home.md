@@ -15,9 +15,9 @@ Before play begins, each player secretly arranges their ships on their primary g
   
 The aim of Battleship is to try and sink all of the other player's ships. All of the player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.
 
-### _Target Platform - This game can only be played on PC
-### _Visual Style - 
-### _Audio Style - 
+### _Target Platform 
+ This game can be played only for Windows Users. 
+
 
 # Game play
 ### Starting a new game
