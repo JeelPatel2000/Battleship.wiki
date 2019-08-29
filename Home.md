@@ -16,20 +16,34 @@ Before play begins, each player secretly arranges their ships on their primary g
 The aim of Battleship is to try and sink all of the other player's ships. All of the player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.  
 
 # Game Screens and Flow
- When user starts the game, he first lands at the main page, which is Landing Page of the game. The main menu consists of 5 options. 
- 1.Play
- 2.Difficulty
- 3.Rules
- 4.Highest Score
- 5.Quit
+### Menu and Options
+ When user starts the game, he first lands at the main page. The main menu consists of 5 options. 
+ 1. Play
+ 2. Difficulty
+ 3. Rules
+ 4. Highest Score
+ 5. Quit
+
+**User Can navigate to any option from any option except option 1 ,as after starting the game, player can just continue or quite the game to access other options.**
+
+# User Interfaces
 
 Option 1: User can select option 1 to start the game. The default difficulty of the game is set to easy. Once the game                has been started, the user can quit the game at any time.
+
 Option 2: Selecting option 2 pops 3 other options. i.e. Easy, Medium, Hard. These are the difficulty levels of the game. User can select any one options. The default selected option is Easy.
-Option 3: Selecting option 3 pops up a screen, which has got rules written on it.
-Option 4: By selecting option 4, player can view the previous high scores of the game.
+
+Option 3: Selecting option 3 pops up a screen, which has got rules written on it. Also to close the rules screen, there is a close button given on top-right corner of the rules card.
+
+Option 4: By selecting option 4, player can view the previous high scores of the game. To close the rules screen, there is a close button given on top-right corner of the highest score board.
+
 Option 5. To close the game.
 
+### In-Game Interaction
+  After the game has stared, its player's turn to select the first block. If the block selected by the player hits the opponents ship then a message is printed on the screen- "You hit something!" and a "hit" sound effect is played, also player gets another chance to select a block. Similarly, if player misses, then a messages is printed on the screen- "You missed!" and a "water" sound effect is played, and its now opponent's turn. 
 
+ Similar sound effects are played for the opponent's turn. Just the message printed on the screen are slightly different. That is, instead of "You" it prints "Opponent".
+
+Once all the ships are destroyed by the player, message is printed - "Player Wins" and "Winning" sound effect is played. Similarly, if opponent wins, message is printed - "You Lost" and "Lost" sound effect is played.
 
 
 # Game play
