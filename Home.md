@@ -43,6 +43,8 @@ Option 5. To close the game.
 
  Similar sound effects are played for the opponent's turn. Just the message printed on the screen are slightly different. That is, instead of "You" it prints "Opponent".
 
+**For each hit "A Red Mark" is displayed at that coordinate to have a record of hits. And for every miss the block turns into light blue color box.**
+
 Once all the ships are destroyed by the player, message is printed - "Player Wins" and "Winning" sound effect is played. Similarly, if opponent wins, message is printed - "You Lost" and "Lost" sound effect is played.
 
 
@@ -67,27 +69,27 @@ As soon as all of one player's ships have been sunk, the game ends.
 1. List of Images which we use in BATTLESHIP GAME - 
 * Background of game
 
-Source - https://motionarray.com/stock-motion-graphics/shimmering-particles-in-water-background-81641
+Source - https://bit.ly/2HxONDn
 
 * Ship's image
 
-Source - https://opengameart.org/content/battleships
+Source - https://bit.ly/2Ugdbi6
 
 * Image of Game Board
 
-Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=4IFnXb_MNLvD3LUPhIO6mAs&q=Battleshipp+game+board&oq=Battleshipp+game+board&gs_l=img.3...229629.232157..232331...0.0..0.407.3120.0j6j3j3j1......0....1..gws-wiz-img.......35i39.mbNklKKPdSE&ved=0ahUKEwi_vKWsyqfkAhW7IbcAHYSBDrMQ4dUDCAY&uact=5#imgrc=p2l3dLoyBQBuLM:
+Source - https://bit.ly/2ZzFucr
 
 * Score Board
 
-Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=SIVnXaegJonC3LUPjdG5yAo&q=score+board+game+battleship&oq=score+board+game+battleship&gs_l=img.3...11909.14515..14740...0.0..0.297.2442.0j5j6......0....1..gws-wiz-img.......0i10i30j0i5i30j0i8i30j0i10i24.GX1VoawPX1o&ved=0ahUKEwin5P3LzafkAhUJIbcAHY1oDqkQ4dUDCAY&uact=5#imgrc=ewVdbpYYOEiJOM:
+Source - https://bit.ly/2UdCPns
 
 * Game Over
 
-Source - https://www.google.com/search?rlz=1C1CHBF_en-GBAU838AU838&biw=1536&bih=706&tbm=isch&sa=1&ei=yY5nXcf9Gt_C3LUPxaidwA4&q=game+over+battleship&oq=game+over+battleship&gs_l=img.3...26791.29832..30061...1.0..0.192.2226.0j14......0....1..gws-wiz-img.......35i39j0j0i8i30.Kn1FiMAD6bk&ved=0ahUKEwiHhoXU1qfkAhVfIbcAHUVUB-gQ4dUDCAY&uact=5#imgrc=r1tG-tw2ba9ZOM:
+Source - https://bit.ly/2MKrwlP
 
 * Button's(PLAY, OPTIONS, PLAYER etc.)
 
-Source - https://opengameart.org/content/buttons-with-hover
+Source - https://bit.ly/32aH1XX
 
 
 
@@ -95,22 +97,22 @@ Source - https://opengameart.org/content/buttons-with-hover
 
 * Background Sound 
 
-Source - https://opengameart.org/content/samurai
+Source - https://bit.ly/2UefMcg
 
 * Correct Target 
 
-Source - https://opengameart.org/content/big-explosion 
+Source - https://bit.ly/2zzm1hb 
 
 * While selecting Buttons
 
-Source - https://opengameart.org/content/4-sci-fi-menu-sounds
+Source - https://bit.ly/30J0gaT
 
 * Game Over
 
-Source - https://opengameart.org/content/game-over-soundold-school
+Source - https://bit.ly/348e9S6
 
 * Ship drown
 
-Source - https://opengameart.org/content/water-splash-yo-frankie
+Source - https://bit.ly/349p0Lo
  
 
