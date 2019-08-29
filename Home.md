@@ -48,6 +48,10 @@ Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=4IFnXb_
 
 Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=SIVnXaegJonC3LUPjdG5yAo&q=score+board+game+battleship&oq=score+board+game+battleship&gs_l=img.3...11909.14515..14740...0.0..0.297.2442.0j5j6......0....1..gws-wiz-img.......0i10i30j0i5i30j0i8i30j0i10i24.GX1VoawPX1o&ved=0ahUKEwin5P3LzafkAhUJIbcAHY1oDqkQ4dUDCAY&uact=5#imgrc=ewVdbpYYOEiJOM:
 
+* Game Over
+
+Source - https://www.google.com/search?rlz=1C1CHBF_en-GBAU838AU838&biw=1536&bih=706&tbm=isch&sa=1&ei=yY5nXcf9Gt_C3LUPxaidwA4&q=game+over+battleship&oq=game+over+battleship&gs_l=img.3...26791.29832..30061...1.0..0.192.2226.0j14......0....1..gws-wiz-img.......35i39j0j0i8i30.Kn1FiMAD6bk&ved=0ahUKEwiHhoXU1qfkAhVfIbcAHUVUB-gQ4dUDCAY&uact=5#imgrc=r1tG-tw2ba9ZOM:
+
 * Button's(PLAY, OPTIONS, PLAYER etc.)
 
 Source - https://opengameart.org/content/buttons-with-hover
