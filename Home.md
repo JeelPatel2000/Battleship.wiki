@@ -32,7 +32,7 @@ As soon as all of one player's ships have been sunk, the game ends.
 * Once the guessing begins, the players may not move the ships.
 
 ## Assets
-List of Images which we use in BATTLESHIP GAME - 
+# List of Images which we use in BATTLESHIP GAME - 
 * Background of game
 
 Source - https://motionarray.com/stock-motion-graphics/shimmering-particles-in-water-background-81641
@@ -53,3 +53,5 @@ Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=SIVnXae
 
 Source - https://opengameart.org/content/buttons-with-hover
 
+
+# List of Audio(sounds) which we use in BATTLESHIP GAME - 
