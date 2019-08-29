@@ -13,11 +13,7 @@
 
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship
   
-The aim of Battleship is to try and sink all of the other player's ships. All of the player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.
-
-### Target Platform 
- This game can be played only for Windows Users. 
-
+The aim of Battleship is to try and sink all of the other player's ships. All of the player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.  
 
 # Game play
 ### Starting a new game
@@ -35,4 +31,8 @@ As soon as all of one player's ships have been sunk, the game ends.
 *  Ships may not overlap each other.
 * Once the guessing begins, the players may not move the ships.
 
+## Assets
+List of Images which we use in BATTLESHIP GAME -
+1. For Background
+   Source - https://www.google.com/search?biw=1536&bih=754&tbm=isch&sa=1&ei=dn1nXZ_MOtvD3LUPq5yuuAo&q=WAter+Background&oq=WAter+Background&gs_l=img.3..0i67l2j0l8.478646.479427..480708...0.0..0.166.783.0j5......0....1..gws-wiz-img.......0i7i30.BBaJkJgWbso&ved=0ahUKEwif38GRxqfkAhXbIbcAHSuOC6cQ4dUDCAY&uact=5#imgrc=WEHMSWiCvL9BNM:
 
