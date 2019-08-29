@@ -1,4 +1,4 @@
-# Team Details
+# **Team Details**
 ## Team Number - 1
 ## Team Members 
                   Jeel Patel(102220664)
