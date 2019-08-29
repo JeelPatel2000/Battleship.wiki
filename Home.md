@@ -1,7 +1,8 @@
 # Team Details
 ## Team Number - 1
-## Team Members -##  ### Jeel Patel
-                  Parth Patel
-                  Ritik Mehta
-                  Tarun Bhatia
+## Team Members -
+                  Jeel Patel(102220664)
+                  Parth Patel(102222275)
+                  Ritik Mehta(102245560)
+                  Tarun Bhatia(102258199)
                     
