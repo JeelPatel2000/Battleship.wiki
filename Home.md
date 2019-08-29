@@ -33,6 +33,6 @@ As soon as all of one player's ships have been sunk, the game ends.
 
 ## Assets
 List of Images which we use in BATTLESHIP GAME -
-1. For Background
+1. Background of game
    Source - https://www.google.com/search?biw=1536&bih=754&tbm=isch&sa=1&ei=dn1nXZ_MOtvD3LUPq5yuuAo&q=WAter+Background&oq=WAter+Background&gs_l=img.3..0i67l2j0l8.478646.479427..480708...0.0..0.166.783.0j5......0....1..gws-wiz-img.......0i7i30.BBaJkJgWbso&ved=0ahUKEwif38GRxqfkAhXbIbcAHSuOC6cQ4dUDCAY&uact=5#imgrc=WEHMSWiCvL9BNM:
 
