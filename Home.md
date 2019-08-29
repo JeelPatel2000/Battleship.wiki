@@ -45,3 +45,7 @@ Source - https://opengameart.org/content/battleships
 
 Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=4IFnXb_MNLvD3LUPhIO6mAs&q=Battleshipp+game+board&oq=Battleshipp+game+board&gs_l=img.3...229629.232157..232331...0.0..0.407.3120.0j6j3j3j1......0....1..gws-wiz-img.......35i39.mbNklKKPdSE&ved=0ahUKEwi_vKWsyqfkAhW7IbcAHYSBDrMQ4dUDCAY&uact=5#imgrc=p2l3dLoyBQBuLM:
 
+* Score Board
+
+Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=SIVnXaegJonC3LUPjdG5yAo&q=score+board+game+battleship&oq=score+board+game+battleship&gs_l=img.3...11909.14515..14740...0.0..0.297.2442.0j5j6......0....1..gws-wiz-img.......0i10i30j0i5i30j0i8i30j0i10i24.GX1VoawPX1o&ved=0ahUKEwin5P3LzafkAhUJIbcAHY1oDqkQ4dUDCAY&uact=5#imgrc=ewVdbpYYOEiJOM:
+
