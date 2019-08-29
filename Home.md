@@ -15,6 +15,23 @@ Before play begins, each player secretly arranges their ships on their primary g
   
 The aim of Battleship is to try and sink all of the other player's ships. All of the player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.  
 
+# Game Screens and Flow
+ When user starts the game, he first lands at the main page, which is Landing Page of the game. The main menu consists of 5 options. 
+ 1.Play
+ 2.Difficulty
+ 3.Rules
+ 4.Highest Score
+ 5.Quit
+
+Option 1: User can select option 1 to start the game. The default difficulty of the game is set to easy. Once the game                has been started, the user can quit the game at any time.
+Option 2: Selecting option 2 pops 3 other options. i.e. Easy, Medium, Hard. These are the difficulty levels of the game. User can select any one options. The default selected option is Easy.
+Option 3: Selecting option 3 pops up a screen, which has got rules written on it.
+Option 4: By selecting option 4, player can view the previous high scores of the game.
+Option 5. To close the game.
+
+
+
+
 # Game play
 ### Starting a new game
 Each player has 5 ships somewhere on their board.
