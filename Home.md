@@ -52,4 +52,14 @@ Source - https://www.google.com/search?biw=1536&bih=706&tbm=isch&sa=1&ei=SIVnXae
 
 Source - https://opengameart.org/content/buttons-with-hover
 
+
 2. List of Audio(sounds) which we use in BATTLESHIP GAME - 
+
+* Background Sound 
+
+Source - https://opengameart.org/content/samurai
+
+* 
+
+Source - https://opengameart.org/content/big-explosion 
+
