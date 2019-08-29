@@ -15,7 +15,7 @@ The aim of Battleship is to try and sink all of the other player's before they s
 
 # Game play
 ### Starting a new game
-each player has 5 ships somewhere on their board.
+Each player has 5 ships somewhere on their board.
 The 5 ships are:  Carrier (occupies 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2).
 ### Playing the game
 Player's take turns guessing by calling out the coordinates. The opponent responds with "hit" or "miss" as appropriate.  Both players should mark their board with pegs:  red for hit, white for miss. For example, if you call out F6 and your opponent does not have any ship located at F6, your opponent would respond with "miss".  You record the miss F6 by placing a white peg on the lower part of your board at F6.  Your opponent records the miss by placing.
