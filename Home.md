@@ -8,5 +8,5 @@
 
 # _Game Title - BATTLESHIP_
 
-# **OVERVIEW**
+# Overview
                     
