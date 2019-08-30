@@ -13,7 +13,10 @@
 
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship
   
-The aim of Battleship is to try and sink all of the other player's ships. All of the player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.  
+The aim of Battleship is to try and sink all of the other player's ships. All of the player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.
+  
+### Target Platform
+Battleship game is only for windows users.
 
 # Game Screens and Flow
 ### Menu and Options
