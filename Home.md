@@ -18,6 +18,9 @@ The aim of Battleship is to try and sink all of the other player's ships. All of
 ### Target Platform
 Battleship game is only for windows users.
 
+### Visual Style
+
+
 # Game Screens and Flow
 ### Menu and Options
  When user starts the game, he first lands at the main page. The main menu consists of 5 options. 
