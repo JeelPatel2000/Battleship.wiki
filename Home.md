@@ -19,7 +19,7 @@ The aim of Battleship is to try and sink all of the other player's ships. All of
 Battleship game is only for windows users.
 
 ### Visual Style
-https://bit.ly/2ZzFucr
+https://bit.ly/30KKA70
 
 # Game Screens and Flow
 ### Menu and Options
