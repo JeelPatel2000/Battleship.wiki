@@ -64,7 +64,7 @@ As soon as all of one player's ships have been sunk, the game ends.
 *  Ships may not overlap each other.
 * Once the guessing begins, the players may not move the ships.
 
-## Assets
+# Assets
 
 1. List of Images which we use in BATTLESHIP GAME - 
 * Background of game
