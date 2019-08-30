@@ -20,7 +20,7 @@ Battleship game is only for windows users.
 
 ### Visual Style
 https://bit.ly/2ZzFucr
-
+![game board](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwij6cC5uKnkAhWCfysKHc1DD1UQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.kidspot.com.au%2Fthings-to-do%2Factivity-articles%2Fhow-to-play-battleships%2Fnews-story%2Fd12ea620a56f61a3597d2ef67d5ce4fd&psig=AOvVaw1ungtrXg_W1kALR3UKSfXB&ust=1567214842609682)
 # Game Screens and Flow
 ### Menu and Options
  When user starts the game, he first lands at the main page. The main menu consists of 5 options. 
