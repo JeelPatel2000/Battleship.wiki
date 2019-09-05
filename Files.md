@@ -1,4 +1,8 @@
-# D6 - list of all the files
+# D6 - List of all the files
+* contributors.txt
+* out.log
+* .gitignore
+
 ### Resources -> animations
 * splash.txt
 * startup.txt
@@ -13,4 +17,5 @@
 * Filedialog.txt
 ###  -> Resources 
 *  highscores.txt
+
  
