@@ -24,3 +24,12 @@
 * Only declare related attribute declarations on a single line, otherwise stack each attribute as a separate declaration.
 * Append folder-name to namespace for source files within sub-folders. 
 * Recursively indent all code blocks contained within braces. 
+## 3.Language Usage
+* Always use the built-in C# data type aliases, not the .NET common type system (CTS).
+* Try to use decimal when fractional numbers must be rounded to a fixed precision for calculations.
+* Try to use int for any non-fractional numeric values that will fit the int datatype - even variables for nonnegative numbers.
+* Never declare an empty catch block.
+* Avoid specifying the type for an en-um - use the default of int unless you have an explicit need for long (very uncommon).
+* Use loops or nested loops.
+* Only declare member variables as private.
+* Try to initialize variables where you declare them.
