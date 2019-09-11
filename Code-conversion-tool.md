@@ -1,0 +1,1 @@
+After doing research on tools that can convert VB (Visual Basic) to C# (C Sharp) codes, telerik online tool has been chosen by our group to do the conversion. (Reference: http://converter.telerik.com/Home/About ).
