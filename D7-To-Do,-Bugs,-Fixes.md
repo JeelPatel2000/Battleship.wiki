@@ -1,0 +1,1 @@
+A list of errors has been made based of what can be obviously found. There is a great likelihood that there are more errors and some of the found ones are not actually errors, mostly which are potential bug fixes. Some of the code has been commented out in some sections, indicating either errors or TO-DO segments. The list of errors can be found on the Trello board here: 
