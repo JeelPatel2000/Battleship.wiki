@@ -74,28 +74,23 @@ As soon as all of one player's ships have been sunk, the game ends.
 
 1. List of Images which we use in BATTLESHIP GAME - 
 * Background of game
-
-Source - https://bit.ly/2HxONDn
+In this the background image will appear when game is start
 
 * Ship's image
-
-Source - https://bit.ly/2Ugdbi6
+The image of ship which can see by the user while playing
 
 * Image of Game Board
-
-Source - https://bit.ly/2ZzFucr
+Game play user on game board
 
 * Score Board
 
-Source - https://bit.ly/2UdCPns
+score board counts the score and tells who will win or lost!!
 
 * Game Over
-
-Source - https://bit.ly/2MKrwlP
+when game is over, this image will appear.
 
 * Button's(PLAY, OPTIONS, PLAYER etc.)
-
-Source - https://bit.ly/32aH1XX
+button images through which user can control the keys and do what they want like quit, play etc.
 
 
 
@@ -103,22 +98,20 @@ Source - https://bit.ly/32aH1XX
 
 * Background Sound 
 
-Source - https://bit.ly/2UefMcg
+background music when game is start
 
 * Correct Target 
 
-Source - https://bit.ly/2zzm1hb 
+when user hit correct target sound will play
 
 * While selecting Buttons
 
-Source - https://bit.ly/30J0gaT
+when user press any button this sound will be hear
 
 * Game Over
-
-Source - https://bit.ly/348e9S6
+when game over sound (audio) is there.
 
 * Ship drown
 
-Source - https://bit.ly/349p0Lo
- 
+when ship will sunk 
 
